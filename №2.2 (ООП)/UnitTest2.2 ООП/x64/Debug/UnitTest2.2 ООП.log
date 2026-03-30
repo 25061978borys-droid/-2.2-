@@ -1,0 +1,61 @@
+﻿  UnitTest2.2 ООП.cpp
+D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.cpp(12,5): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file '/UnitTest2.2 ООП.cpp')
+  
+D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.cpp(17,5): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file '/UnitTest2.2 ООП.cpp')
+  
+D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.cpp(26,9): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file '/UnitTest2.2 ООП.cpp')
+  
+D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.cpp(52,35): error C2248: 'StringOfSymbols::str': cannot access private member declared in class 'StringOfSymbols'
+  (compiling source file '/UnitTest2.2 ООП.cpp')
+      D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.h(13,11):
+      see declaration of 'StringOfSymbols::str'
+      D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.h(10,7):
+      see declaration of 'StringOfSymbols'
+  
+D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.cpp(52,51): error C2248: 'StringOfSymbols::str': cannot access private member declared in class 'StringOfSymbols'
+  (compiling source file '/UnitTest2.2 ООП.cpp')
+      D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.h(13,11):
+      see declaration of 'StringOfSymbols::str'
+      D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.h(10,7):
+      see declaration of 'StringOfSymbols'
+  
+D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.cpp(53,19): error C2248: 'StringOfSymbols::str': cannot access private member declared in class 'StringOfSymbols'
+  (compiling source file '/UnitTest2.2 ООП.cpp')
+      D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.h(13,11):
+      see declaration of 'StringOfSymbols::str'
+      D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.h(10,7):
+      see declaration of 'StringOfSymbols'
+  
+D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.cpp(54,19): error C2248: 'StringOfSymbols::str': cannot access private member declared in class 'StringOfSymbols'
+  (compiling source file '/UnitTest2.2 ООП.cpp')
+      D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.h(13,11):
+      see declaration of 'StringOfSymbols::str'
+      D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.h(10,7):
+      see declaration of 'StringOfSymbols'
+  
+D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.cpp(55,32): error C2248: 'StringOfSymbols::first': cannot access private member declared in class 'StringOfSymbols'
+  (compiling source file '/UnitTest2.2 ООП.cpp')
+      D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.h(14,9):
+      see declaration of 'StringOfSymbols::first'
+      D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.h(10,7):
+      see declaration of 'StringOfSymbols'
+  
+D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.cpp(55,41): error C2248: 'StringOfSymbols::second': cannot access private member declared in class 'StringOfSymbols'
+  (compiling source file '/UnitTest2.2 ООП.cpp')
+      D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.h(15,9):
+      see declaration of 'StringOfSymbols::second'
+      D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.h(10,7):
+      see declaration of 'StringOfSymbols'
+  
+D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.cpp(53,5): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file '/UnitTest2.2 ООП.cpp')
+  
+D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.cpp(54,5): error C4996: 'strcat': This function or variable may be unsafe. Consider using strcat_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file '/UnitTest2.2 ООП.cpp')
+  
+D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.cpp(86,5): error C4996: 'strcpy': This function or variable may be unsafe. Consider using strcpy_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details.
+  (compiling source file '/UnitTest2.2 ООП.cpp')
+  

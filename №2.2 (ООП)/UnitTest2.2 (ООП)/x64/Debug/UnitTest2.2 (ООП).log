@@ -1,0 +1,21 @@
+﻿  pch.cpp
+  UnitTest2.2 (ООП).cpp
+D:\ООП (навчання)\№2.2 (ООП)\UnitTest2.2 (ООП)\UnitTest2.2 (ООП).cpp(1,9): warning C4005: '_CRT_SECURE_NO_WARNINGS': macro redefinition
+      D:\ООП (навчання)\№2.2 (ООП)\UnitTest2.2 (ООП)\UnitTest2.2 (ООП).cpp(1,9):
+      '_CRT_SECURE_NO_WARNINGS' previously declared on the command line
+  
+D:\ООП (навчання)\№2.2 (ООП)\UnitTest2.2 (ООП)\UnitTest2.2 (ООП).cpp(1,9): warning C4603: '_CRT_SECURE_NO_WARNINGS': macro is not defined or definition is different after precompiled header use
+  (compiling source file '/UnitTest2.2 (ООП).cpp')
+      D:\ООП (навчання)\№2.2 (ООП)\UnitTest2.2 (ООП)\UnitTest2.2 (ООП).cpp(1,9):
+      Add macro to precompiled header instead of defining here
+      D:\ООП (навчання)\№2.2 (ООП)\UnitTest2.2 (ООП)\UnitTest2.2 (ООП).cpp(2,1):
+      use of precompiled header
+  
+D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.cpp(1,9): warning C4005: '_CRT_SECURE_NO_WARNINGS': macro redefinition
+  (compiling source file '/UnitTest2.2 (ООП).cpp')
+      D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\StringOfSymbols.cpp(1,9):
+      '_CRT_SECURE_NO_WARNINGS' previously declared on the command line
+  
+     Creating library D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\x64\Debug\UnitTest2.2 (ООП).lib and object D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\x64\Debug\UnitTest2.2 (ООП).exp
+LINK : warning LNK4232: name UnitTest2.2 (ООП).dll contains non-ASCII characters, DLL may not load on system with ANSI codepage other than 1251
+  UnitTest2.2 (ООП).vcxproj -> D:\ООП (навчання)\№2.2 (ООП)\№2.2 (ООП)\x64\Debug\UnitTest2.2 (ООП).dll
